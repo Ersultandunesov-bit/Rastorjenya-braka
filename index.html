@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Расторжение брака</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    text-align: center;
+  }
+  #gorilla {
+    display: none;
+    max-width: 100%;
+  }
+</style>
+</head>
+<body>
+<div id="message">Расторжение брака для подтверждения...</div>
+<img id="gorilla" src="gorilla.png" alt="Горилла с факом">
+<script>
+  // Задержка 3 секунды
+  setTimeout(() => {
+    document.getElementById('message').style.display = 'none';
+    document.getElementById('gorilla').style.display = 'block';
+  }, 3000); // 3000 миллисекунд = 3 секунды
+</script>
+</body>
+</html>
